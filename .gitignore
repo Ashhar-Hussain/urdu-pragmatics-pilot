@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+results/*_predictions.csv
+results/*_summary.json
+results/summary_all_models.json
